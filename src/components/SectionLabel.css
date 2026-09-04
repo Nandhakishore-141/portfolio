@@ -1,0 +1,24 @@
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: var(--space-3xl);
+  font-family: var(--font-mono);
+  font-size: var(--font-micro);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.section-label__number {
+  color: var(--emerald);
+  font-weight: 500;
+}
+
+.section-label__separator {
+  color: var(--border-hover);
+}
+
+.section-label__text {
+  color: var(--text-muted);
+  font-weight: 400;
+}
